@@ -1,0 +1,41 @@
+body{
+    background-color:white;
+    font-family:sans-serif;
+}
+.parent{
+    display:flex;
+    background-color:pink;
+    height: 150px;;
+    border-radius:4px;
+}
+.child{
+    background-color:cadetblue;
+    padding: 10px 20px;
+    margin:5px;
+    border-radius:4px;
+    color:white;
+}
+.bottom-right{
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+.center-center{
+    justify-content: center;
+    align-items:center;
+}
+.bottom-center{
+    justify-content:center;
+    align-items:flex-end;
+}
+.top-left{
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.top-center{
+    justify-content: center;
+    align-items: flex-start;
+}
+.middle-right{
+    justify-content:flex-end;
+    align-items:center;
+}
